@@ -51,7 +51,7 @@ const ChildMindingSixWeekScreen: React.FC = () => {
         </View>
 
         {/* Hero Section */}
-        <ImageBackground source={require('../assets/images/child-minding-course.jpg')} style={styles.hero} resizeMode="cover">
+        <ImageBackground source={require('../assets/images/child-minding-course.jpg')} style={styles.hero}>
           <View style={styles.heroOverlay}>
             <View style={styles.heroContent}>
               <Text style={styles.heroTitle}>Child Minding Training Program</Text>
@@ -309,6 +309,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     height: 500,
+    resizeMode: 'cover',
   },
   heroOverlay: {
     backgroundColor: 'rgba(0, 0, 0, 0.6)',

@@ -57,7 +57,7 @@ const CourseDetailScreen: React.FC<Props> = ({ route }) => {
         </View>
 
         {/* Hero Section */}
-        <ImageBackground source={course.image} style={styles.hero} resizeMode="cover">
+        <ImageBackground source={course.image} style={styles.hero}>
           <View style={styles.heroOverlay}>
             <View style={styles.heroContent}>
               <Text style={styles.heroTitle}>{course.title}</Text>
@@ -154,6 +154,7 @@ const styles = StyleSheet.create({
     height: 400,
     justifyContent: 'center',
     alignItems: 'center',
+    resizeMode: 'cover',
   },
   heroOverlay: {
     backgroundColor: 'rgba(0, 0, 0, 0.6)',

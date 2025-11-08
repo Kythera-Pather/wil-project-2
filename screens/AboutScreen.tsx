@@ -45,7 +45,6 @@ const AboutScreen: React.FC = () => {
         <ImageBackground
           source={require('../assets/images/homepage.jpg')}
           style={styles.hero}
-          resizeMode="cover"
         >
           <View style={styles.heroOverlay}>
             <Text style={styles.heroTitle}>Our Impact</Text>

@@ -36,7 +36,7 @@ const HomeScreen: React.FC = () => {
         <View style={styles.mobileNavContainer}>
             {navLinks.map((link) => (
               <TouchableOpacity
-                key={link.screen}
+                key={link.label}
                 style={styles.mobileNavLink}
                 onPress={() => handleNavigation(link.screen)}
               >
@@ -46,11 +46,9 @@ const HomeScreen: React.FC = () => {
         </View>
 
         {/* Hero Section */}
-          <View>
             <ImageBackground
               source={require('../assets/images/homepage.jpg')}
               style={styles.hero}
-              resizeMode="cover"
             >
               <View style={styles.heroOverlay}>
                 <View style={styles.heroTextContainer}>
@@ -66,7 +64,6 @@ const HomeScreen: React.FC = () => {
                 </View>
               </View>
             </ImageBackground>
-          </View>
         {/* --- Hero Section Temporarily Removed for Debugging --- */}
 
           {/* Stats Section */}
@@ -118,7 +115,6 @@ const HomeScreen: React.FC = () => {
                   <Image 
                     source={require('../assets/images/first-aid-course.jpg')} 
                     style={styles.courseImage}
-                    resizeMode="cover"
                   />
                 </View>
                 <View style={styles.courseContent}>
@@ -137,7 +133,6 @@ const HomeScreen: React.FC = () => {
                   <Image 
                     source={require('../assets/images/cooking-course.jpg')} 
                     style={styles.courseImage}
-                    resizeMode="cover"
                   />
                 </View>
                 <View style={styles.courseContent}>
@@ -156,7 +151,6 @@ const HomeScreen: React.FC = () => {
                   <Image 
                     source={require('../assets/images/child-minding-course.jpg')} 
                     style={styles.courseImage}
-                    resizeMode="cover"
                   />
                 </View>
                 <View style={styles.courseContent}>
@@ -247,7 +241,7 @@ const styles = StyleSheet.create({
     width: '100%',
     justifyContent: 'center',
     alignItems: 'center',
-    // height: 580, // REMOVED: This fixed height was blocking the ScrollView.
+    resizeMode: 'cover',
   },
   heroOverlay: {
     backgroundColor: 'rgba(0, 0, 0, 0.6)',
@@ -537,12 +531,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 30,
     width: '100%',
-    alignContent: 'center',
-    textAlign: 'center',
     alignItems: 'center',
-    height: 450,
-    // height: 450, // REMOVED: This fixed height was blocking the scroll.
-    backgroundColor: '#ffffffff',
   },
   courseCard: {
     backgroundColor: '#D9D9D9',
@@ -562,6 +551,7 @@ const styles = StyleSheet.create({
   courseImage: {
     width: '100%',
     height: '100%',
+    resizeMode: 'cover', // This is correct for an Image style
   },
   courseContent: {
     flex: 1,
@@ -622,8 +612,6 @@ const styles = StyleSheet.create({
     backgroundColor: '#002a18',
     padding: 20,
     textAlign: 'center',
-    height: 400,
-    // height: 400, // REMOVED: This fixed height was blocking the scroll.
   },
   testimonialsTitle: {
     color: '#ffffffff',

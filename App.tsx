@@ -18,7 +18,7 @@ import SewingCourseScreen from './screens/SewingSixMonthScreen';
 import LandscapingCourseScreen from './screens/LandscapingSixMonthScreen';
 import LifeSkillsCourseScreen from './screens/LifeSkillSixMonthScreen';
 import CourseDetailScreen from './screens/CourseDetailScreen';
-import FeeCalculationResultsScreen from './screens/FeeCalculator';
+
 const Stack = createStackNavigator<RootStackParamList>();
 
 
@@ -42,7 +42,7 @@ function App() {
         <Stack.Screen name="SewingCourse" component={SewingCourseScreen} />
         <Stack.Screen name="LandscapingCourse" component={LandscapingCourseScreen} />
         <Stack.Screen name="LifeSkillsCourse" component={LifeSkillsCourseScreen} />
-        <Stack.Screen name="FeeCalculationResults" component={FeeCalculationResultsScreen} />
+    
         <Stack.Screen name="CourseDetail" component={CourseDetailScreen} />
       </Stack.Navigator>
     </NavigationContainer>

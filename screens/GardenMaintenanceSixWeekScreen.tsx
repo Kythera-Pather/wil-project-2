@@ -53,7 +53,6 @@ const GardenMaintenanceSixWeekScreen: React.FC = () => {
       <ImageBackground
         source={require('../assets/images/garden-main-course.jpg')}
         style={styles.hero}
-        resizeMode="cover"
       >
         <View style={styles.heroOverlay}>
           <View style={styles.heroContent}>
@@ -315,6 +314,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     height: 500,
+    resizeMode: 'cover',
   },
   heroOverlay: {
     backgroundColor: 'rgba(0, 0, 0, 0.6)',
