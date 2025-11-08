@@ -22,6 +22,8 @@ const HomeScreen: React.FC = () => {
     { label: 'Course Selection', screen: 'CourseSelection' as keyof RootStackParamList },
     { label: 'Contact Us', screen: 'Contact' as keyof RootStackParamList },
     { label: 'About Us', screen: 'AboutScreen' as keyof RootStackParamList }, 
+    { label: 'Sign Up', screen: 'Signup' as keyof RootStackParamList },
+    { label: 'Log In', screen: 'Login' as keyof RootStackParamList },
   
   ];
 
